@@ -1,4 +1,4 @@
-# PythonCodeFlowVizualizer
+# python-code-flow-visualizer
 
 Visualizador de flujo de código python.
 
